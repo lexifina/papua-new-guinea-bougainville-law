@@ -1,0 +1,21 @@
+{
+ "corpus": "pg/bougainville/acts",
+ "path": "papua-new-guinea/bougainville/acts",
+ "acts": 3,
+ "future_branch": "future",
+ "publisher": "Autonomous Bougainville Government (abg.gov.pg)",
+ "name": "Autonomous Region of Bougainville",
+ "code": "PG-NSB",
+ "language": "en",
+ "coverage": "3 acts, 3 dated versions from 2004-11-12 to 2014-12-31; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2004-11-12",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Autonomous Bougainville Government (abg.gov.pg).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
