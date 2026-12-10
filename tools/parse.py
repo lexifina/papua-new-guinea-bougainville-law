@@ -310,7 +310,7 @@ def main() -> None:
             'Checked: the letters and digits of every unit and heading, in order, equal those of the PDF read a '
             'second time with pypdf (pages 3-16, running titles and page numbers left out).',
         ],
-        'ai_use': ['A model (Claude) wrote the parse code and chose the layout; it wrote no law text. Every word of '
+        'ai_use': ['A model wrote the parse code and chose the layout; it wrote no law text. Every word of '
                    'law comes from the Autonomous Bougainville Government\'s PDF.'],
     }
     out = HERE / 'corpus.d' / '10-constitution.json'
